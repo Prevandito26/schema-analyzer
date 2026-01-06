@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+venv/
+
+# Output
+output/
+
+# Config secrets
+config/settings.yaml
+
+# OS
+.DS_Store
+Thumbs.db
